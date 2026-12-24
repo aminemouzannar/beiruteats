@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11151f">
+  <title>Beirut Eats | Opening December 28</title>
+  <meta name="description" content="Big flavor, fresh ingredients, and fast service at Beirut Eats.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Beirut Eats home">
+      <span class="brand-name">beirut</span>
+      <span class="brand-sub">EATS</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#favorites">Menu</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="header-order" href="https://www.doordash.com/search/store/?query=Beirut%20Eats%2C%2024676%20Ford%20Rd%2C%20Dearborn%20Heights%2C%20MI%2048127" target="_blank" rel="noopener">
+      <span class="cart-icon" aria-hidden="true"></span>
+      Order Now
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="opening-label">Grand opening · December 28</p>
+        <h1>Big Flavor<br>from Beirut.</h1>
+        <p class="hero-subtitle">Burgers, Chicken, Fries<br>and more — Fresh, Fast, and Always Satisfying.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="https://www.doordash.com/search/store/?query=Beirut%20Eats%2C%2024676%20Ford%20Rd%2C%20Dearborn%20Heights%2C%20MI%2048127" target="_blank" rel="noopener">
+            <span class="cart-icon" aria-hidden="true"></span>
+            Order Now
+          </a>
+          <a class="button button-yellow" href="#favorites">
+            <span class="menu-icon" aria-hidden="true"></span>
+            View Menu
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-media" role="img" aria-label="A freshly made cheeseburger and fries">
+        <div class="angle-line angle-one"></div>
+        <div class="angle-line angle-two"></div>
+        <img class="burger-photo" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=88" alt="Classic cheeseburger">
+      </div>
+    </section>
+
+    <section class="feature-strip" aria-label="Our promises">
+      <div class="feature"><span class="feature-icon leaf-icon" aria-hidden="true"></span><strong>Fresh Ingredients</strong></div>
+      <div class="feature"><span class="feature-icon flame-icon" aria-hidden="true"></span><strong>Bold Flavors</strong></div>
+      <div class="feature"><span class="feature-icon tray-icon" aria-hidden="true"></span><strong>Made to Order</strong></div>
+      <div class="feature"><span class="feature-icon bolt-icon" aria-hidden="true"></span><strong>Fast &amp; Friendly Service</strong></div>
+    </section>
+
+    <section class="favorites" id="favorites">
+      <h2><span></span>Our Favorites<span></span></h2>
+      <div class="card-grid">
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=700&q=85" alt="Beef burger">
+          <h3>Burgers</h3>
+        </article>
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1615297928064-24977384d0da?auto=format&fit=crop&w=700&q=85" alt="Chicken sandwich">
+          <h3>Chicken<br>Sandwiches</h3>
+        </article>
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85" alt="Loaded fries">
+          <h3>Loaded Fries</h3>
+        </article>
+        <article class="food-card">
+          <img src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=85" alt="Chicken tenders">
+          <h3>Chicken<br>Tenders</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="location-bar" id="contact">
+      <div class="location-main">
+        <span class="pin-icon" aria-hidden="true"></span>
+        <div>
+          <strong>Visit Us in Dearborn Heights</strong>
+          <p>24676 Ford Rd, Dearborn Heights, MI 48127</p>
+        </div>
+      </div>
+      <a class="directions-button" href="https://maps.google.com/?q=24676+Ford+Rd,+Dearborn+Heights,+MI+48127" target="_blank" rel="noopener">
+        <span class="pin-small" aria-hidden="true"></span>
+        Get Directions
+      </a>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
