@@ -14,3 +14,13 @@ mainNav.addEventListener('click', (event) => {
     menuToggle.setAttribute('aria-label', 'Open menu');
   }
 });
+
+const contactForm = document.querySelector('.contact-form');
+if (contactForm) {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const submitButton = contactForm.querySelector('.submit-button');
+    submitButton.textContent = 'Message Sent';
+    submitButton.disabled = true;
+  });
+}

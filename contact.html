@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11151f">
+  <title>Contact | Beirut Eats</title>
+  <meta name="description" content="Contact information and working hours for Beirut Eats.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Beirut Eats home">
+      <span class="brand-name">beirut</span>
+      <span class="brand-sub">EATS</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#favorites">Menu</a>
+      <a href="index.html#about">About Us</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+
+    <a class="header-order" href="https://www.doordash.com/search/store/?query=Beirut%20Eats%2C%2024676%20Ford%20Rd%2C%20Dearborn%20Heights%2C%20MI%2048127" target="_blank" rel="noopener">
+      <span class="cart-icon" aria-hidden="true"></span>
+      Order Now
+    </a>
+  </header>
+
+  <main class="contact-page">
+    <section class="contact-layout" aria-label="Restaurant contact details">
+      <div class="contact-details">
+        <article class="contact-card">
+          <h2>Our locations:</h2>
+          <div class="location-detail">
+            <span class="pin-icon" aria-hidden="true"></span>
+            <address>24676 Ford Rd<br>Dearborn Heights, MI 48127</address>
+          </div>
+          <a class="directions-button" href="https://maps.google.com/?q=24676+Ford+Rd,+Dearborn+Heights,+MI+48127" target="_blank" rel="noopener">
+            <span class="pin-small" aria-hidden="true"></span>
+            Get Directions
+          </a>
+        </article>
+
+        <article class="contact-card">
+          <h2>Working Hours:</h2>
+          <p class="hours">All Week | 1 PM – 1 AM</p>
+        </article>
+      </div>
+
+      <div class="contact-form-panel">
+        <form class="contact-form" action="#" method="post">
+          <h2>Send Us a Message</h2>
+          <div class="form-field">
+            <label for="full-name">Full Name</label>
+            <input id="full-name" name="full-name" type="text" placeholder="Full name" autocomplete="name">
+          </div>
+
+          <div class="form-field">
+            <label for="email">Email <span>(required)</span></label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="123-456-7890" autocomplete="tel">
+          </div>
+
+          <div class="form-field">
+            <label for="message">Message <span>(required)</span></label>
+            <textarea id="message" name="message" placeholder="Your message here..." rows="5" required></textarea>
+          </div>
+
+          <button class="submit-button" type="submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
